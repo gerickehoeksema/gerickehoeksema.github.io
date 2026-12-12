@@ -2,15 +2,15 @@
   "name": "Gericke Hoeksema",
   "givenName": "Gericke",
   "familyName": "Hoeksema",
-  "jobTitle": "Software Architect",
+  "jobTitle": "Senior Developer and Tech Lead",
   "headline": "Software Developer - Cyclist - Chess player - Xbox gamer - Not yet a surfer - Fueled by Coffee",
   "location": {
     "locality": "Jeffreys Bay",
     "country": "South Africa",
     "countryCode": "ZA"
   },
-  "description": "Gericke Hoeksema — Software Architect specialising in Azure cloud, microservices, and .NET",
-  "shareDescription": "Software architect in Jeffreys Bay. Azure, microservices and .NET by day; gravel roads, chess and the Jimny the rest of the time.",
+  "description": "Gericke Hoeksema — Senior Developer and Tech Lead specialising in Azure cloud, microservices, and .NET",
+  "shareDescription": "Senior developer and tech lead in Jeffreys Bay. Azure, microservices and .NET by day; gravel roads, chess and the Jimny the rest of the time.",
   "image": "images/profile-600.webp",
   "knowsAbout": [
     "C#",
