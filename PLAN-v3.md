@@ -89,7 +89,7 @@ A three-way segmented control under the profile header:
 ### 4.1 Structure
 - `styles.css` is already organised into `@layer reset, tokens, base, layout, components, utilities`. Once the build step exists, split each layer into its own file and bundle at build time.
 - ~~Render components from data~~: done. One template per content type in `build/SiteBuilder/Rendering/`; Life cards come with Phase 3.
-- Fix the inconsistent title: `<title>` says "Software Architect" while the experience section says "Senior Software Developer". The `<title>`, Open Graph title and JSON-LD job title are now all driven by `jobTitle` in `content/profile.json`, so this is a one-line change once decision 1 is made.
+- ~~Fix the inconsistent title~~: done. The `<title>`, Open Graph title and JSON-LD job title say "Senior Developer and Tech Lead", driven by `jobTitle` in `content/profile.json`.
 
 ### 4.2 Emergency page (QR sticker)
 The QR stickers on the bikes and helmets are printed, so **`/medical` is a contract that must never break**, and the page must open instantly for a stranger with no login.
@@ -168,7 +168,7 @@ The same builder, but deployed to **Azure Static Web Apps (Free tier)** instead 
 
 ## 8. Decisions for you
 
-1. **Positioning:** "Software Architect" or "Senior Developer / Tech Lead, working towards architect"? The headline, `<title>`, and meta description should agree. They all live in `content/profile.json` now (`jobTitle`, `headline`, `description`).
+1. ~~**Positioning**~~: decided, "Senior Developer and Tech Lead", working towards architect. Set in `content/profile.json` (`jobTitle`, `description`, `shareDescription`).
 2. ~~**Build stack**~~: decided, the C# builder (Option B) on GitHub Pages.
 3. **Medical page content:** it stays public for the QR code. Should anything currently on it be trimmed (for example ID number or address)?
 4. **Default lens** for first-time visitors: All, or Work?

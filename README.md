@@ -101,7 +101,7 @@ Parsing is strict: an unknown field fails the build, so a typo like `visiblity: 
   "name": "Gericke Hoeksema",
   "givenName": "Gericke",
   "familyName": "Hoeksema",
-  "jobTitle": "Software Architect",
+  "jobTitle": "Senior Developer and Tech Lead",
   "headline": "Software Developer - Cyclist - Chess player - Xbox gamer - Not yet a surfer",
   "location": { "locality": "Jeffreys Bay", "country": "South Africa", "countryCode": "ZA" },
   "description": "Shown in search results",
