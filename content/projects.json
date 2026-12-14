@@ -6,5 +6,13 @@
     "url": "https://www.taxyou.co.za",
     "linkText": "Visit project",
     "icon": "receipt"
+  },
+  {
+    "id": "budget-tracker",
+    "title": "Budget Tracker",
+    "description": "A free, phone-first budget app I built to replace my monthly budget spreadsheet. It keeps your data on your own device and handles debit orders, spending envelopes and savings goals, with optional South African tax tags. Built with Next.js and TypeScript, and part of the TaxYou family.",
+    "url": "https://budget.taxyou.co.za",
+    "linkText": "Visit project",
+    "icon": "wallet"
   }
 ]
