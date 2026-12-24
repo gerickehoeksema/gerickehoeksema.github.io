@@ -10,6 +10,26 @@
     <link rel="canonical" href="https://gerickehoeksema.co.za/medical/">
     <!-- Self-contained on purpose: no external CSS, fonts or scripts, so it loads on a weak signal. -->
     <style>
+        /* Dark colours copied from the profile's tokens in /styles.css (the dark half of each
+           light-dark() pair), so this page matches the profile in dark mode. Copied, not linked,
+           so the page stays self-contained. Keep them in step if the profile palette changes. */
+        :root {
+            color-scheme: dark;
+            --amber: #f2a541;
+            --bg: #0c1624;
+            --surface: #142235;
+            --surface-inset: #0f1b2b;
+            --surface-hover: #1a2b42;
+            --border: #1f2f45;
+            --border-strong: #2e4360;
+            --text: #ece7dd;
+            --text-2: #a9b3c1;
+            --accent: var(--amber);
+            --accent-soft: rgb(242 165 65 / 0.12);
+            --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.35);
+            --shadow: 0 6px 20px rgb(0 0 0 / 0.45);
+        }
+
         * {
             margin: 0;
             padding: 0;
@@ -19,8 +39,8 @@
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
             line-height: 1.6;
-            color: #e2e8f0;
-            background: #0a1628;
+            color: var(--text);
+            background: var(--bg);
             padding: 0 12px;
         }
 
@@ -28,10 +48,10 @@
             max-width: 600px;
             margin: 20px auto;
             padding: 30px;
-            background: #152238;
-            border: 1px solid #1e293b;
+            background: var(--surface);
+            border: 1px solid var(--border);
             border-radius: 16px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+            box-shadow: var(--shadow);
         }
 
         /* Header */
@@ -61,7 +81,7 @@
 
         .last-updated {
             margin-bottom: 10px;
-            color: #94a3b8;
+            color: var(--text-2);
             font-size: 0.875rem;
         }
 
@@ -69,8 +89,8 @@
         .medical-section {
             margin-bottom: 25px;
             padding: 20px;
-            background: #0a1628;
-            border: 1px solid #1e293b;
+            background: var(--surface-inset);
+            border: 1px solid var(--border);
             border-radius: 12px;
         }
 
@@ -79,7 +99,7 @@
             align-items: center;
             gap: 8px;
             margin-bottom: 15px;
-            color: #60a5fa;
+            color: var(--accent);
             font-size: 1.1rem;
             text-transform: uppercase;
             letter-spacing: 1px;
@@ -92,7 +112,7 @@
 
         .medical-section li {
             padding: 12px 0;
-            border-bottom: 1px solid #1e293b;
+            border-bottom: 1px solid var(--border);
         }
 
         .medical-section li:last-child {
@@ -101,7 +121,7 @@
 
         .medical-section li strong {
             margin-right: 8px;
-            color: #60a5fa;
+            color: var(--accent);
         }
 
         /* Phone numbers: tap to call, same colour as the surrounding text */
@@ -116,10 +136,10 @@
         .important-note {
             margin-top: 25px;
             padding: 18px;
-            background: #422006;
-            border-left: 4px solid #f59e0b;
+            background: var(--accent-soft);
+            border-left: 4px solid var(--amber);
             border-radius: 8px;
-            color: #fbbf24;
+            color: var(--accent);
         }
 
         .important-note strong {
@@ -130,25 +150,26 @@
         .back-link {
             margin-top: 30px;
             padding-top: 20px;
-            border-top: 2px solid #1e293b;
+            border-top: 2px solid var(--border);
             text-align: center;
         }
 
         .back-link a {
             display: inline-block;
             padding: 10px 20px;
-            border: 2px solid #3b82f6;
+            border: 2px solid var(--border-strong);
             border-radius: 8px;
-            background: rgba(59, 130, 246, 0.1);
-            color: #60a5fa;
+            background: var(--surface);
+            color: var(--text);
             font-weight: 600;
             text-decoration: none;
             transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
         }
 
         .back-link a:hover {
-            background: rgba(59, 130, 246, 0.2);
-            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+            border-color: var(--accent);
+            background: var(--surface-hover);
+            box-shadow: var(--shadow-sm);
             transform: translateY(-2px);
         }
 
