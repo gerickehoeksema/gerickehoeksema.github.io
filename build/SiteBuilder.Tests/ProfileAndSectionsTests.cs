@@ -86,6 +86,32 @@ public class ProfileAndSectionsTests
     }
 
     [Fact]
+    public void A_mailto_button_opens_the_visitors_mail_app_in_place()
+    {
+        using var site = new TestSite().WithJson("links.json", """
+            [
+              { "id": "email", "label": "Email", "url": "mailto:me@example.com", "icon": "mail", "primary": true }
+            ]
+            """);
+
+        site.Build();
+
+        Assert.Contains(
+            "<a href=\"mailto:me@example.com\" class=\"btn btn-primary\"><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-mail\"/></svg>Email</a>",
+            site.Read("index.html"));
+    }
+
+    [Theory]
+    [InlineData("https://example.com", true)]
+    [InlineData("http://example.com", true)]
+    [InlineData("mailto:me@example.com", false)]
+    [InlineData("tel:+27000000000", false)]
+    [InlineData("#about", false)]
+    [InlineData("certifications/a.pdf", false)]
+    public void Only_web_links_to_other_sites_open_in_a_new_tab(string link, bool expected) =>
+        Assert.Equal(expected, SiteBuilder.Rendering.Links.OpensInNewTab(link));
+
+    [Fact]
     public void Intro_and_about_are_rendered_from_markdown()
     {
         using var site = new TestSite()
