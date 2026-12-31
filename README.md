@@ -112,7 +112,7 @@ Parsing is strict: an unknown field fails the build, so a typo like `visiblity: 
 }
 ```
 
-**A header button** (`content/links.json`, shown in file order). `primary: true` makes it the amber button; `brand` colours the icon. A `#` link (a placeholder until you have the URL) stays on the page without opening a new tab; set `"visibility": "draft"` to hide a button instead.
+**A header button** (`content/links.json`, shown in file order). `primary: true` makes it the amber button; `brand` colours the icon. A `#` link (a placeholder until you have the URL) stays on the page without opening a new tab; set `"visibility": "draft"` to hide a button instead. Web links (`https://`) open in a new tab; `mailto:` and `tel:` links open the visitor's own mail or phone app in place, so the Email button is a plain `mailto:` link.
 
 ```json
 { "id": "strava", "label": "Strava", "url": "https://www.strava.com/athletes/3057211", "icon": "strava", "brand": "strava" }

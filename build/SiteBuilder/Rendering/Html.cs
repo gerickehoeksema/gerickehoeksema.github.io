@@ -95,8 +95,13 @@ internal static class Links
             ? string.Join('/', link.Split('/').Select(Uri.EscapeDataString))
             : link;
 
-    /// <summary>External links open in a new tab; in-page and site links don't.</summary>
-    public static bool OpensInNewTab(string link) => !IsLocal(link);
+    /// <summary>
+    /// Web links to other sites open in a new tab. In-page and site links don't, and neither do
+    /// mailto: and tel: links, which hand over to the visitor's own mail or phone app.
+    /// </summary>
+    public static bool OpensInNewTab(string link) =>
+        Uri.TryCreate(link, UriKind.Absolute, out var uri)
+        && (uri.Scheme == Uri.UriSchemeHttps || uri.Scheme == Uri.UriSchemeHttp);
 
     /// <summary>"PDF" for a link to a .pdf file, so screen readers can say what opens; otherwise null.</summary>
     public static string? Kind(string link)
